@@ -1,0 +1,1 @@
+The Mac OS stub for cross compilation was last updated in the 7.2 release. We do not plan on regularly updating the stub. If you would like to maintain the stub for the 4D community, feel free to reach out to [William Ford](mailto:wford@orchardsoft.com).
